@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Category Feature Cards</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for vector icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom styles to match the precise colors and subtle background gradient */
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Light gray background matching the image's aesthetic */
+            background-color: #f7f7f7; 
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        /* Defining the custom colors based on the image */
+        .color-orange { background-color: #e57a3e; }
+        .color-teal { background-color: #008779; }
+        .color-dark-teal { background-color: #004d49; }
+        
+        /* Card hover effect */
+        .card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); /* Subtle initial shadow */
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        /* General button styling */
+        .btn-base {
+            padding: 0.75rem 1.75rem;
+            font-size: 0.875rem; /* text-sm */
+            font-weight: 600;
+            border-radius: 9999px; /* full rounded */
+            transition: background-color 0.2s, opacity 0.2s;
+            border: 1px solid white; /* White border as shown in the image */
+        }
+
+        .btn-hover:hover { 
+            opacity: 0.85; 
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Grid layout: 1 column on mobile, 3 columns on large screens -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 rounded-xl overflow-hidden shadow-2xl">
+            
+            <!-- Card 1: Sedans (Orange) -->
+            <div class="card p-8 sm:p-10 color-orange text-white">
+                <!-- Icon & Title Container -->
+                <div class="mb-6">
+                    <!-- Icon placeholder: Car -->
+                    <div class="p-3 bg-white bg-opacity-10 rounded-full w-fit mb-4">
+                        <i data-lucide="car" class="w-6 h-6 stroke-2 text-white"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold uppercase tracking-wider">
+                        Sedans
+                    </h2>
+                </div>
+                
+                <!-- Description -->
+                <p class="text-sm opacity-90 leading-relaxed mb-10 min-h-[90px] flex items-start">
+                    Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.
+                </p>
+                
+                <!-- Button -->
+                <button class="btn-base btn-hover bg-white text-gray-800 border-none">
+                    Learn More
+                </button>
+            </div>
+
+            <!-- Card 2: SUVs (Teal) -->
+            <div class="card p-8 sm:p-10 color-teal text-white">
+                <!-- Icon & Title Container -->
+                <div class="mb-6">
+                    <!-- Icon placeholder: SUV/Truck -->
+                    <div class="p-3 bg-white bg-opacity-10 rounded-full w-fit mb-4">
+                        <i data-lucide="truck" class="w-6 h-6 stroke-2 text-white"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold uppercase tracking-wider">
+                        SUVs
+                    </h2>
+                </div>
+                
+                <!-- Description -->
+                <p class="text-sm opacity-90 leading-relaxed mb-10 min-h-[90px] flex items-start">
+                    Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.
+                </p>
+                
+                <!-- Button -->
+                <button class="btn-base btn-hover bg-white text-gray-800 border-none">
+                    Learn More
+                </button>
+            </div>
+
+            <!-- Card 3: Luxury (Dark Teal) -->
+            <div class="card p-8 sm:p-10 color-dark-teal text-white">
+                <!-- Icon & Title Container -->
+                <div class="mb-6">
+                    <!-- Icon placeholder: Luxury/Crown -->
+                    <div class="p-3 bg-white bg-opacity-10 rounded-full w-fit mb-4">
+                        <i data-lucide="crown" class="w-6 h-6 stroke-2 text-white"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold uppercase tracking-wider">
+                        Luxury
+                    </h2>
+                </div>
+                
+                <!-- Description -->
+                <p class="text-sm opacity-90 leading-relaxed mb-10 min-h-[90px] flex items-start">
+                    Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.
+                </p>
+                
+                <!-- Button -->
+                <button class="btn-base btn-hover bg-white text-gray-800 border-none">
+                    Learn More
+                </button>
+            </div>
+
+        </div>
+    </div>
+    
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
